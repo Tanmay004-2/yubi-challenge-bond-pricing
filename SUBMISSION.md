@@ -1,9 +1,9 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-**Candidate Name:** [Your Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** [Tanmay Sharma]
+**Institution & Roll Identifier:** [VIT bhopal|23BCY10346]
+**GitHub Repository Link:** [https://github.com/Tanmay004-2/yubi-challenge-bond-pricing]
+**Target Commit Hash:** [2a5a0d5]
 
 ## 1. Problem Definition
 Given a term sheet (face, coupon, frequency, issue/maturity, day-count, business-day rule), market data (yield or clean price, zero curve) and a settlement date, produce a deterministic, auditable price, accrued interest, yield and rate-risk, fast enough to price large books.
